@@ -2,9 +2,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from app import create_app
 from app.diffing import detect_revision_changes
 from app.monitor import MonitorService
-from app.storage import init_database
+from app.storage import get_connection, init_database
 from app.web import register_routes
 from flask import Flask
 
@@ -62,6 +63,92 @@ class WebTests(unittest.TestCase):
             self.assertEqual("ok", payload["status"])
             self.assertIn("monitor", payload)
             self.assertFalse(payload["monitor"]["is_running"])
+
+    def test_diff_range_supports_days_ago_query(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db_path = str(Path(temp_dir) / "components.db")
+            init_database(db_path)
+            connection = get_connection(db_path)
+            connection.execute(
+                """
+                INSERT INTO snapshots (id, workspace_url, created_at, total_count, fetched_count)
+                VALUES (?, ?, ?, ?, ?)
+                """,
+                (1, "https://example.365.altium.com/", "2026-03-25T12:00:00+00:00", 1, 1),
+            )
+            connection.execute(
+                """
+                INSERT INTO snapshots (id, workspace_url, created_at, total_count, fetched_count)
+                VALUES (?, ?, ?, ?, ?)
+                """,
+                (2, "https://example.365.altium.com/", "2026-03-28T12:00:00+00:00", 1, 1),
+            )
+            connection.execute(
+                """
+                INSERT INTO components (
+                    snapshot_id,
+                    component_id,
+                    name,
+                    comment,
+                    description,
+                    folder_name,
+                    parameters_json,
+                    raw_json
+                )
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    1,
+                    "cmp-1",
+                    "CMP-052-000587-1",
+                    None,
+                    None,
+                    "Library",
+                    "[]",
+                    '{"id":"cmp-1","name":"CMP-052-000587-1","comment":null,"description":null,"folder":{"name":"Library"},"details":{"parameters":[]}}',
+                ),
+            )
+            connection.execute(
+                """
+                INSERT INTO components (
+                    snapshot_id,
+                    component_id,
+                    name,
+                    comment,
+                    description,
+                    folder_name,
+                    parameters_json,
+                    raw_json
+                )
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    2,
+                    "cmp-2",
+                    "CMP-052-000587-2",
+                    None,
+                    None,
+                    "Library",
+                    "[]",
+                    '{"id":"cmp-2","name":"CMP-052-000587-2","comment":null,"description":null,"folder":{"name":"Library"},"details":{"parameters":[]}}',
+                ),
+            )
+            connection.commit()
+            connection.close()
+
+            app = create_app()
+            app.config.update(
+                DATABASE_PATH=db_path,
+                NEXAR_WORKSPACE_URL="https://example.365.altium.com/",
+            )
+
+            response = app.test_client().get("/diff/range?fromDaysAgo=5&toDaysAgo=2")
+
+            self.assertEqual(200, response.status_code)
+            payload = response.get_json()
+            self.assertEqual("5 days ago", payload["requestedRange"]["from"])
+            self.assertEqual("2 days ago", payload["requestedRange"]["to"])
+            self.assertEqual(1, payload["summary"]["revisionChanged"])
 
 
 if __name__ == "__main__":

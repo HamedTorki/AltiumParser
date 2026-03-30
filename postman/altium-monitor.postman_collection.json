@@ -85,6 +85,64 @@
         "description": "Returns the diff between the latest snapshot and the snapshot at or before N minutes ago."
       },
       "response": []
+    },
+    {
+      "name": "Diff Range By Days Ago",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/diff/range?fromDaysAgo={{fromDaysAgo}}&toDaysAgo={{toDaysAgo}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "diff",
+            "range"
+          ],
+          "query": [
+            {
+              "key": "fromDaysAgo",
+              "value": "{{fromDaysAgo}}"
+            },
+            {
+              "key": "toDaysAgo",
+              "value": "{{toDaysAgo}}"
+            }
+          ]
+        },
+        "description": "Returns the diff between the snapshot at or before N days ago and the snapshot at or before M days ago."
+      },
+      "response": []
+    },
+    {
+      "name": "Diff Range By ISO Datetime",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/diff/range?from={{fromIso}}&to={{toIso}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "diff",
+            "range"
+          ],
+          "query": [
+            {
+              "key": "from",
+              "value": "{{fromIso}}"
+            },
+            {
+              "key": "to",
+              "value": "{{toIso}}"
+            }
+          ]
+        },
+        "description": "Returns the diff between the snapshot at or before the requested ISO-8601 start time and the snapshot at or before the requested ISO-8601 end time."
+      },
+      "response": []
     }
   ],
   "variable": [
@@ -96,6 +154,26 @@
     {
       "key": "minutes",
       "value": "10",
+      "type": "string"
+    },
+    {
+      "key": "fromDaysAgo",
+      "value": "5",
+      "type": "string"
+    },
+    {
+      "key": "toDaysAgo",
+      "value": "2",
+      "type": "string"
+    },
+    {
+      "key": "fromIso",
+      "value": "2026-03-25T00:00:00Z",
+      "type": "string"
+    },
+    {
+      "key": "toIso",
+      "value": "2026-03-28T00:00:00Z",
       "type": "string"
     }
   ]
