@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.env
+altium_components.db
+monitor_components.py
+api_server.py
+update_component.py
+main.py

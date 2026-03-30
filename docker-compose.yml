@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  altium-monitor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: altium-monitor
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "${PORT:-8000}:8000"
+    volumes:
+      - "${DATABASE_HOST_DIR:-./db}:/var/lib/altium-monitor-db"
+      - ./data:/app/data

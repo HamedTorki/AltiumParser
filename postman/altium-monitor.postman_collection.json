@@ -1,0 +1,102 @@
+{
+  "info": {
+    "_postman_id": "5a0d4b61-d74b-4da7-8613-a7ed7cd0c4d8",
+    "name": "Altium Monitor API",
+    "description": "Postman collection for the Flask-based Altium 365 / Nexar component monitor service.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "health"
+          ]
+        },
+        "description": "Returns service health, workspace URL, DB path, latest snapshot ID, and monitor state."
+      },
+      "response": []
+    },
+    {
+      "name": "Latest Snapshot",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/snapshots/latest",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "snapshots",
+            "latest"
+          ]
+        },
+        "description": "Returns the most recent snapshot summary."
+      },
+      "response": []
+    },
+    {
+      "name": "Latest Diff",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/diff/latest",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "diff",
+            "latest"
+          ]
+        },
+        "description": "Returns the diff between the latest snapshot and the previous one."
+      },
+      "response": []
+    },
+    {
+      "name": "Diff By Minutes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/diff?minutes={{minutes}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "diff"
+          ],
+          "query": [
+            {
+              "key": "minutes",
+              "value": "{{minutes}}"
+            }
+          ]
+        },
+        "description": "Returns the diff between the latest snapshot and the snapshot at or before N minutes ago."
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8000",
+      "type": "string"
+    },
+    {
+      "key": "minutes",
+      "value": "10",
+      "type": "string"
+    }
+  ]
+}
