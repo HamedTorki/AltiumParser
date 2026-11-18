@@ -32,9 +32,10 @@ def log_change(change, label):
 
 
 class MonitorService:
-    def __init__(self, client, config):
+    def __init__(self, client, config, notifier=None):
         self.client = client
         self.config = config
+        self.notifier = notifier
         self._thread = None
         self._run_lock = threading.Lock()
         self._state_lock = threading.Lock()
@@ -53,6 +54,9 @@ class MonitorService:
         self._thread = threading.Thread(target=self.run_forever, daemon=True, name="component-monitor")
         self._thread.start()
 
+    def set_client(self, client):
+        self.client = client
+
     def get_status(self):
         with self._state_lock:
             return dict(self._state)
@@ -66,11 +70,12 @@ class MonitorService:
             started_at = datetime.now(timezone.utc).isoformat()
             self._update_state(is_running=True, last_started_at=started_at, last_error=None)
             try:
-                result, snapshot_id, created_at = take_snapshot(
+                result, snapshot_id, created_at, pruned_snapshot_count = take_snapshot(
                     client=self.client,
                     db_path=self.config["DATABASE_PATH"],
                     workspace_url=self.config["NEXAR_WORKSPACE_URL"],
                     page_size=self.config["PAGE_SIZE"],
+                    snapshot_retention_days=self.config["SNAPSHOT_RETENTION_DAYS"],
                 )
                 previous_snapshot_id = get_previous_snapshot_id(self.config["DATABASE_PATH"], snapshot_id)
 
@@ -81,6 +86,11 @@ class MonitorService:
 
                 print()
                 print(f"[{created_at}] Snapshot {snapshot_id}")
+                if pruned_snapshot_count:
+                    print(
+                        f"Pruned {pruned_snapshot_count} snapshot(s) older than "
+                        f"{self.config['SNAPSHOT_RETENTION_DAYS']} day(s)."
+                    )
                 if previous_snapshot_id is None:
                     print(
                         f"Initial baseline saved with {result['fetchedComponentCount']} components in "
@@ -111,12 +121,27 @@ class MonitorService:
                     log_change(change, "REVISION")
                 for change in diff["updated"]:
                     log_change(change, "UPDATED ")
+
+                if self.notifier is not None:
+                    try:
+                        self.notifier.send_snapshot_diff(snapshot_id, created_at, diff)
+                    except Exception as notify_exc:
+                        now = datetime.now(timezone.utc).isoformat()
+                        print(f"[{now}] Email notifier error: {notify_exc}")
             except Exception as exc:
                 self._update_state(last_error=str(exc))
+                if self.notifier is not None:
+                    try:
+                        self.notifier.send_monitor_error(str(exc))
+                    except Exception as notify_exc:
+                        now = datetime.now(timezone.utc).isoformat()
+                        print(f"[{now}] Email notifier error: {notify_exc}")
                 raise
             finally:
                 finished_at = datetime.now(timezone.utc).isoformat()
                 self._update_state(is_running=False, last_finished_at=finished_at)
+                if self.notifier is not None and self._state.get("last_error") is None:
+                    self.notifier.clear_error_state()
 
     def run_forever(self):
         print("Background monitor started.")

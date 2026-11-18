@@ -2,21 +2,30 @@ from datetime import datetime, timedelta, timezone
 
 from .diffing import detect_revision_changes, diff_components
 from .storage import (
+    get_snapshot_at_or_after,
     get_latest_snapshot,
     get_previous_snapshot_id,
     get_snapshot_at_or_before,
+    load_snapshot_raw_rows,
     load_snapshot_components,
+    prune_snapshots_older_than,
     save_snapshot,
 )
 
 
-def take_snapshot(client, db_path, workspace_url, page_size):
+def take_snapshot(client, db_path, workspace_url, page_size, snapshot_retention_days=None):
     result = client.get_all_library_components(
         workspace_url=workspace_url,
         page_size=page_size,
     )
     snapshot_id, created_at = save_snapshot(db_path, result)
-    return result, snapshot_id, created_at
+
+    pruned_snapshot_count = 0
+    if snapshot_retention_days is not None and snapshot_retention_days >= 0:
+        cutoff_time = datetime.now(timezone.utc) - timedelta(days=snapshot_retention_days)
+        pruned_snapshot_count = prune_snapshots_older_than(db_path, cutoff_time.isoformat())
+
+    return result, snapshot_id, created_at, pruned_snapshot_count
 
 
 def serialize_change(change):
@@ -36,6 +45,27 @@ def serialize_snapshot(snapshot):
         "totalCount": snapshot["total_count"],
         "fetchedCount": snapshot["fetched_count"],
     }
+
+
+def resolve_snapshot_for_time(db_path, target_iso, *, prefer="before"):
+    if prefer == "before":
+        primary = get_snapshot_at_or_before(db_path, target_iso)
+        if primary is not None:
+            return primary, "atOrBefore"
+        fallback = get_snapshot_at_or_after(db_path, target_iso)
+        if fallback is not None:
+            return fallback, "atOrAfter"
+    elif prefer == "after":
+        primary = get_snapshot_at_or_after(db_path, target_iso)
+        if primary is not None:
+            return primary, "atOrAfter"
+        fallback = get_snapshot_at_or_before(db_path, target_iso)
+        if fallback is not None:
+            return fallback, "atOrBefore"
+    else:
+        raise ValueError(f"Unsupported snapshot resolution preference: {prefer}")
+
+    return None, None
 
 
 def build_diff_between_snapshots(db_path, from_snapshot_id, to_snapshot_id):
@@ -81,13 +111,13 @@ def build_diff_from_minutes_ago(db_path, minutes_ago):
 
 
 def build_diff_from_time_range(db_path, from_time_iso, to_time_iso, *, requested_from=None, requested_to=None):
-    from_snapshot = get_snapshot_at_or_before(db_path, from_time_iso)
+    from_snapshot, from_resolution = resolve_snapshot_for_time(db_path, from_time_iso, prefer="before")
     if from_snapshot is None:
-        raise ValueError(f"No snapshot found at or before {requested_from or from_time_iso}.")
+        raise ValueError(f"No snapshot found near {requested_from or from_time_iso}.")
 
-    to_snapshot = get_snapshot_at_or_before(db_path, to_time_iso)
+    to_snapshot, to_resolution = resolve_snapshot_for_time(db_path, to_time_iso, prefer="before")
     if to_snapshot is None:
-        raise ValueError(f"No snapshot found at or before {requested_to or to_time_iso}.")
+        raise ValueError(f"No snapshot found near {requested_to or to_time_iso}.")
 
     if from_snapshot["created_at"] > to_snapshot["created_at"]:
         raise ValueError("The requested 'from' time must be earlier than or equal to the requested 'to' time.")
@@ -98,6 +128,16 @@ def build_diff_from_time_range(db_path, from_time_iso, to_time_iso, *, requested
         "requestedRange": {
             "from": requested_from or from_time_iso,
             "to": requested_to or to_time_iso,
+        },
+        "resolvedRange": {
+            "from": {
+                "match": from_resolution,
+                "snapshot": serialize_snapshot(from_snapshot),
+            },
+            "to": {
+                "match": to_resolution,
+                "snapshot": serialize_snapshot(to_snapshot),
+            },
         },
         "fromSnapshot": serialize_snapshot(from_snapshot),
         "toSnapshot": serialize_snapshot(to_snapshot),
@@ -130,9 +170,37 @@ def build_latest_diff(db_path):
     if previous_snapshot_id is None:
         raise ValueError("Only one snapshot exists so far. Wait for the next monitor cycle.")
 
+    previous_snapshot = resolve_snapshot_for_time(
+        db_path,
+        latest["created_at"],
+        prefer="before",
+    )[0]
+    if previous_snapshot is None or previous_snapshot["id"] == latest["id"]:
+        previous_snapshot = get_snapshot_at_or_before(
+            db_path,
+            (datetime.fromisoformat(latest["created_at"]) - timedelta(microseconds=1)).isoformat(),
+        )
+    if previous_snapshot is None:
+        raise ValueError("Only one snapshot exists so far. Wait for the next monitor cycle.")
+
     diff = build_diff_between_snapshots(db_path, previous_snapshot_id, latest["id"])
     return {
         "generatedAt": datetime.now(timezone.utc).isoformat(),
+        "fromSnapshot": serialize_snapshot(previous_snapshot),
         "toSnapshot": serialize_snapshot(latest),
         **diff,
+    }
+
+
+def build_latest_raw_response(db_path, limit=10):
+    latest = get_latest_snapshot(db_path)
+    if latest is None:
+        raise ValueError("No snapshots found in the database yet.")
+
+    rows = load_snapshot_raw_rows(db_path, latest["id"], limit=limit)
+    return {
+        "generatedAt": datetime.now(timezone.utc).isoformat(),
+        "snapshot": serialize_snapshot(latest),
+        "limit": limit,
+        "rows": rows,
     }

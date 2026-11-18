@@ -1,5 +1,6 @@
 from .monitor import MonitorService
 from .nexar_client import NexarClient
+from .notifier import EmailNotifier
 
 
 def build_client(app):
@@ -22,7 +23,9 @@ def get_monitor_service(app):
     monitor = app.extensions.get("monitor_service")
     if monitor is None:
         client = build_client(app)
-        monitor = MonitorService(client, app.config)
+        notifier = EmailNotifier(app.config)
+        app.extensions["email_notifier"] = notifier
+        monitor = MonitorService(client, app.config, notifier=notifier)
         app.extensions["monitor_service"] = monitor
     return monitor
 
@@ -30,4 +33,14 @@ def get_monitor_service(app):
 def start_monitor_service(app):
     monitor = get_monitor_service(app)
     monitor.start()
+    return monitor
+
+
+def refresh_monitor_service_client(app):
+    monitor = app.extensions.get("monitor_service")
+    if monitor is None:
+        return None
+
+    if hasattr(monitor, "set_client"):
+        monitor.set_client(build_client(app))
     return monitor

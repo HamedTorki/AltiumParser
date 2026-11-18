@@ -1,0 +1,4322 @@
+{
+    "generatedAt": "2026-04-07T13:12:03.130802+00:00",
+    "limit": 10,
+    "rows": [
+        {
+            "componentId": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/dea64250-a832-4eca-abee-5d453a292e39",
+            "name": "CMP-00000-1",
+            "raw": {
+                "comment": "LM1117",
+                "description": "Test",
+                "details": {
+                    "parameters": [
+                        {
+                            "name": "RoHS",
+                            "type": "TEXT",
+                            "value": "Compliant"
+                        },
+                        {
+                            "name": "Min Input Voltage",
+                            "type": "TEXT",
+                            "value": "2.6V"
+                        },
+                        {
+                            "name": "Length",
+                            "type": "TEXT",
+                            "value": "6.5mm"
+                        },
+                        {
+                            "name": "Max Output Voltage",
+                            "type": "TEXT",
+                            "value": "13.8V"
+                        },
+                        {
+                            "name": "Dropout Voltage",
+                            "type": "TEXT",
+                            "value": "1.2V"
+                        },
+                        {
+                            "name": "Number of Channels",
+                            "type": "TEXT",
+                            "value": "1"
+                        },
+                        {
+                            "name": "Radiation Hardening",
+                            "type": "TEXT",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Max Operating Temperature",
+                            "type": "TEXT",
+                            "value": "125°C"
+                        },
+                        {
+                            "name": "Current Rating",
+                            "type": "TEXT",
+                            "value": "800mA"
+                        },
+                        {
+                            "name": "Output Current",
+                            "type": "TEXT",
+                            "value": "800mA"
+                        },
+                        {
+                            "name": "Number of Regulators",
+                            "type": "TEXT",
+                            "value": "1"
+                        },
+                        {
+                            "name": "Thickness",
+                            "type": "TEXT",
+                            "value": "1.6mm"
+                        },
+                        {
+                            "name": "Schedule B",
+                            "type": "TEXT",
+                            "value": "8542390000, 8542390000|8542390000|8542390000|8542390000|8542390000"
+                        },
+                        {
+                            "name": "Output Voltage",
+                            "type": "TEXT",
+                            "value": "13.8V"
+                        },
+                        {
+                            "name": "Manufacturer Lifecycle Status",
+                            "type": "TEXT",
+                            "value": "ACTIVE"
+                        },
+                        {
+                            "name": "Polarity",
+                            "type": "TEXT",
+                            "value": "Positive"
+                        },
+                        {
+                            "name": "Min Current Limit",
+                            "type": "TEXT",
+                            "value": "800mA"
+                        },
+                        {
+                            "name": "Contact Plating",
+                            "type": "TEXT",
+                            "value": "Tin"
+                        },
+                        {
+                            "name": "Max Supply Voltage",
+                            "type": "TEXT",
+                            "value": "15V"
+                        },
+                        {
+                            "name": "Mounting Technology",
+                            "type": "TEXT",
+                            "value": "Surface Mount"
+                        },
+                        {
+                            "name": "Max Output current",
+                            "type": "TEXT",
+                            "value": "800mA"
+                        },
+                        {
+                            "name": "Accuracy",
+                            "type": "TEXT",
+                            "value": "1%"
+                        },
+                        {
+                            "name": "Width",
+                            "type": "TEXT",
+                            "value": "3.5mm"
+                        },
+                        {
+                            "name": "Output Voltage Accuracy",
+                            "type": "TEXT",
+                            "value": "1%"
+                        },
+                        {
+                            "name": "Reference Voltage",
+                            "type": "TEXT",
+                            "value": "1.262V"
+                        },
+                        {
+                            "name": "Quiescent Current",
+                            "type": "TEXT",
+                            "value": "5mA"
+                        },
+                        {
+                            "name": "Lifecycle Status",
+                            "type": "TEXT",
+                            "value": "Production"
+                        },
+                        {
+                            "name": "Number of Outputs",
+                            "type": "TEXT",
+                            "value": "1"
+                        },
+                        {
+                            "name": "Height",
+                            "type": "TEXT",
+                            "value": "1.8mm"
+                        },
+                        {
+                            "name": "Min Output Voltage",
+                            "type": "TEXT",
+                            "value": "1.25V"
+                        },
+                        {
+                            "name": "Min Operating Temperature",
+                            "type": "TEXT",
+                            "value": "-40°C"
+                        },
+                        {
+                            "name": "Case/Package",
+                            "type": "TEXT",
+                            "value": "SOT-223"
+                        },
+                        {
+                            "name": "Output Type",
+                            "type": "TEXT",
+                            "value": "Adjustable"
+                        },
+                        {
+                            "name": "REACH SVHC",
+                            "type": "TEXT",
+                            "value": "No"
+                        },
+                        {
+                            "name": "Pins",
+                            "type": "TEXT",
+                            "value": "4"
+                        },
+                        {
+                            "name": "Lead Free",
+                            "type": "TEXT",
+                            "value": "Lead Free"
+                        }
+                    ]
+                },
+                "folder": {
+                    "name": "Integrated Circuits"
+                },
+                "id": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/dea64250-a832-4eca-abee-5d453a292e39",
+                "name": "CMP-00000-1"
+            }
+        },
+        {
+            "componentId": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/6E4163C7-B02C-4635-9ABD-64FC2F894B4E",
+            "name": "CMP-051-000000-1",
+            "raw": {
+                "comment": "LMH0303SQ/NOPB",
+                "description": "IC/SMT/SDI-Cable-Driver/LMH0303/LLP16",
+                "details": {
+                    "parameters": [
+                        {
+                            "name": "operating_life",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_Description",
+                            "type": "TEXT",
+                            "value": "IC/SMT/SDI-Cable-Driver/LMH0303/LLP16"
+                        },
+                        {
+                            "name": "resolution",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "inductance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SECOND_SOURCE",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_radiation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "manufacturer",
+                            "type": "TEXT",
+                            "value": "TEXAS INSTRUMENTS"
+                        },
+                        {
+                            "name": "memory_size",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "load_capacitance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "min_supply_voltage",
+                            "type": "TEXT",
+                            "value": "3.135V"
+                        },
+                        {
+                            "name": "interface_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "peak_reverse_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "accuracy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "specific_feature",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_gates",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "socket_usage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resistor_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "general_function",
+                            "type": "TEXT",
+                            "value": "3 Gbps HD/SD SDI Cable Driver"
+                        },
+                        {
+                            "name": "pin_configuration",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_unit",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "current_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "optical_power",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SEPS_EE_stock",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_range",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "diode_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "attenuation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "on_resistance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_energy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_tolerance",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "tolerance",
+                            "type": "PERCENT",
+                            "value": ""
+                        },
+                        {
+                            "name": "off_isolation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_position",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_IO_pin",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pluggable_pin_length",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_drivers",
+                            "type": "TEXT",
+                            "value": "1"
+                        },
+                        {
+                            "name": "series",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "polarity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "breaking_capacity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "voltage_rating",
+                            "type": "VOLTAGE",
+                            "value": ""
+                        },
+                        {
+                            "name": "capacitance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "bandwidth_limit_frequency",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "isolation_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "input_voltage_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "threshold_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "coil_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "chip_technology",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_saturation_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "technology_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "HelpURL",
+                            "type": "TEXT",
+                            "value": "L:\\ALTIUM_LIBRARY\\COMPONENT_DOCUMENTATION\\1035795"
+                        },
+                        {
+                            "name": "availability_state",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "luminous_intensity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_rotation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_macrocells",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "grid_pitch",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "US_MATERIALNUMBER",
+                            "type": "TEXT",
+                            "value": "009562-00"
+                        },
+                        {
+                            "name": "casing",
+                            "type": "TEXT",
+                            "value": "LLP16"
+                        },
+                        {
+                            "name": "safety_standard",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_NUMBER",
+                            "type": "TEXT",
+                            "value": "1035795"
+                        },
+                        {
+                            "name": "orientation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_DC_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "output_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ALTERNATIVE_PART",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ESR",
+                            "type": "RESISTANCE",
+                            "value": ""
+                        },
+                        {
+                            "name": "supply_voltage",
+                            "type": "TEXT",
+                            "value": "3.3V"
+                        },
+                        {
+                            "name": "volume",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "CHECK_STATE",
+                            "type": "TEXT",
+                            "value": "2018-02-08_NL_MJ_JPI_AB"
+                        },
+                        {
+                            "name": "mounting_connection",
+                            "type": "TEXT",
+                            "value": "SMT"
+                        },
+                        {
+                            "name": "power_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "reverse_Zener_clamp_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "travel",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "oscillator_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "filter_component_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "order_number",
+                            "type": "TEXT",
+                            "value": "LMH0303SQ/NOPB"
+                        },
+                        {
+                            "name": "temperature_drift",
+                            "type": "TEMPERATURE",
+                            "value": ""
+                        },
+                        {
+                            "name": "UL_file",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "impedance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_supply_voltage",
+                            "type": "TEXT",
+                            "value": "3.465V"
+                        },
+                        {
+                            "name": "contact_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_principle",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_range",
+                            "type": "TEXT",
+                            "value": "-40°C to +85°C"
+                        },
+                        {
+                            "name": "sensitivity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "color",
+                            "type": "TEXT",
+                            "value": ""
+                        }
+                    ]
+                },
+                "folder": {
+                    "name": "Cables"
+                },
+                "id": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/6E4163C7-B02C-4635-9ABD-64FC2F894B4E",
+                "name": "CMP-051-000000-1"
+            }
+        },
+        {
+            "componentId": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/A1F82636-FD7F-4BE3-9315-6F04CEA12D27",
+            "name": "CMP-051-000001-1",
+            "raw": {
+                "comment": "MAX3802UTK+",
+                "description": "IC/SMT/EQUALIZER/MAX3802UTK/68-TQFN",
+                "details": {
+                    "parameters": [
+                        {
+                            "name": "memory_size",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_DC_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "specific_feature",
+                            "type": "TEXT",
+                            "value": "Data Rates Up to 3.2Gbps"
+                        },
+                        {
+                            "name": "input_voltage_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "voltage_rating",
+                            "type": "VOLTAGE",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_Description",
+                            "type": "TEXT",
+                            "value": "IC/SMT/EQUALIZER/MAX3802UTK/68-TQFN"
+                        },
+                        {
+                            "name": "ALTERNATIVE_PART",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "load_capacitance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "accuracy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "orientation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_radiation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "attenuation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resistor_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "sensitivity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "general_function",
+                            "type": "TEXT",
+                            "value": "Quad Cable Equalizer/Driver"
+                        },
+                        {
+                            "name": "measuring_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "volume",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_IO_pin",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "filter_component_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_saturation_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "optical_power",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_NUMBER",
+                            "type": "TEXT",
+                            "value": "1061295"
+                        },
+                        {
+                            "name": "capacitance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_unit",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resolution",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "grid_pitch",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_energy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_principle",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ESR",
+                            "type": "RESISTANCE",
+                            "value": ""
+                        },
+                        {
+                            "name": "inductance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_gates",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "casing",
+                            "type": "TEXT",
+                            "value": "QFN68 (10x10mm) + Heatsink"
+                        },
+                        {
+                            "name": "operating_life",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "power_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "order_number",
+                            "type": "TEXT",
+                            "value": "MAX3802UTK+"
+                        },
+                        {
+                            "name": "switch_position",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "chip_technology",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pin_configuration",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "supply_voltage",
+                            "type": "TEXT",
+                            "value": "3.3V"
+                        },
+                        {
+                            "name": "safety_standard",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "threshold_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SECOND_SOURCE",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "current_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "output_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "reverse_Zener_clamp_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "diode_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "luminous_intensity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "series",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "off_isolation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "travel",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "HelpURL",
+                            "type": "TEXT",
+                            "value": "L:\\ALTIUM_LIBRARY\\COMPONENT_DOCUMENTATION\\1061295"
+                        },
+                        {
+                            "name": "US_MATERIALNUMBER",
+                            "type": "TEXT",
+                            "value": "1061295"
+                        },
+                        {
+                            "name": "CHECK_STATE",
+                            "type": "TEXT",
+                            "value": "2018-02-08_KR_UM_KR_AB"
+                        },
+                        {
+                            "name": "manufacturer",
+                            "type": "TEXT",
+                            "value": "MAXIM"
+                        },
+                        {
+                            "name": "on_resistance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_range",
+                            "type": "TEXT",
+                            "value": "0°C to +85°C"
+                        },
+                        {
+                            "name": "frequency_tolerance",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "UL_file",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "availability_state",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "min_supply_voltage",
+                            "type": "TEXT",
+                            "value": "3.14V"
+                        },
+                        {
+                            "name": "coil_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_supply_voltage",
+                            "type": "TEXT",
+                            "value": "3.46V"
+                        },
+                        {
+                            "name": "tolerance",
+                            "type": "PERCENT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_drivers",
+                            "type": "TEXT",
+                            "value": "4"
+                        },
+                        {
+                            "name": "color",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "isolation_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_macrocells",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "polarity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "bandwidth_limit_frequency",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_range",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_rotation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "mounting_connection",
+                            "type": "TEXT",
+                            "value": "SMT"
+                        },
+                        {
+                            "name": "oscillator_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "socket_usage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "technology_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "interface_type",
+                            "type": "TEXT",
+                            "value": "LVDS 3.2Gbps"
+                        },
+                        {
+                            "name": "impedance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pluggable_pin_length",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "peak_reverse_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "breaking_capacity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_drift",
+                            "type": "TEMPERATURE",
+                            "value": ""
+                        },
+                        {
+                            "name": "SEPS_EE_stock",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_current",
+                            "type": "TEXT",
+                            "value": ""
+                        }
+                    ]
+                },
+                "folder": {
+                    "name": "Cables"
+                },
+                "id": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/A1F82636-FD7F-4BE3-9315-6F04CEA12D27",
+                "name": "CMP-051-000001-1"
+            }
+        },
+        {
+            "componentId": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/C8824809-001B-4259-8C01-3EB3B674C575",
+            "name": "CMP-051-000002-1",
+            "raw": {
+                "comment": "MAX3814CHJ+",
+                "description": "IC/SMT/DVI_Equal_Driver/MAX3814/32TQFP",
+                "details": {
+                    "parameters": [
+                        {
+                            "name": "peak_reverse_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_gates",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "travel",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "chip_technology",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "socket_usage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pin_configuration",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pluggable_pin_length",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_position",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_range",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "general_function",
+                            "type": "TEXT",
+                            "value": "DVI FR4/Cable equalizer"
+                        },
+                        {
+                            "name": "current_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "attenuation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "capacitance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "HelpURL",
+                            "type": "TEXT",
+                            "value": "L:\\ALTIUM_LIBRARY\\COMPONENT_DOCUMENTATION\\1663690"
+                        },
+                        {
+                            "name": "luminous_intensity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "threshold_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resolution",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "min_supply_voltage",
+                            "type": "TEXT",
+                            "value": "3.0V"
+                        },
+                        {
+                            "name": "casing",
+                            "type": "TEXT",
+                            "value": "TQFP32"
+                        },
+                        {
+                            "name": "measuring_principle",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_saturation_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "manufacturer",
+                            "type": "TEXT",
+                            "value": "MAXIM"
+                        },
+                        {
+                            "name": "max_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "filter_component_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resistor_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_macrocells",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "accuracy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "order_number",
+                            "type": "TEXT",
+                            "value": "MAX3814CHJ+"
+                        },
+                        {
+                            "name": "breaking_capacity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "sensitivity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "voltage_rating",
+                            "type": "VOLTAGE",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_Description",
+                            "type": "TEXT",
+                            "value": "IC/SMT/DVI_Equal_Driver/MAX3814/32TQFP"
+                        },
+                        {
+                            "name": "contact_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "CHECK_STATE",
+                            "type": "TEXT",
+                            "value": "2018-02-15_JPI_AB_xx"
+                        },
+                        {
+                            "name": "on_resistance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "diode_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "safety_standard",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "off_isolation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "mounting_connection",
+                            "type": "TEXT",
+                            "value": "SMT"
+                        },
+                        {
+                            "name": "number_of_drivers",
+                            "type": "TEXT",
+                            "value": "4"
+                        },
+                        {
+                            "name": "volume",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "reverse_Zener_clamp_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_IO_pin",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "load_capacitance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "coil_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_energy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_DC_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SECOND_SOURCE",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "tolerance",
+                            "type": "PERCENT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_rotation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ESR",
+                            "type": "RESISTANCE",
+                            "value": ""
+                        },
+                        {
+                            "name": "polarity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "impedance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "memory_size",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "optical_power",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "input_voltage_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "specific_feature",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_supply_voltage",
+                            "type": "TEXT",
+                            "value": "3.6V"
+                        },
+                        {
+                            "name": "color",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_range",
+                            "type": "TEXT",
+                            "value": "0°C to +70°C"
+                        },
+                        {
+                            "name": "oscillator_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SEPS_EE_stock",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "operating_life",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "interface_type",
+                            "type": "TEXT",
+                            "value": "TMDS"
+                        },
+                        {
+                            "name": "frequency_tolerance",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "supply_voltage",
+                            "type": "TEXT",
+                            "value": "3.0V to 3.6V"
+                        },
+                        {
+                            "name": "technology_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "isolation_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "US_MATERIALNUMBER",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "orientation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "UL_file",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "series",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "inductance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_radiation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_NUMBER",
+                            "type": "TEXT",
+                            "value": "1663690"
+                        },
+                        {
+                            "name": "output_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_unit",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "power_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "bandwidth_limit_frequency",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "grid_pitch",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "availability_state",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ALTERNATIVE_PART",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_drift",
+                            "type": "TEMPERATURE",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_type",
+                            "type": "TEXT",
+                            "value": ""
+                        }
+                    ]
+                },
+                "folder": {
+                    "name": "Cables"
+                },
+                "id": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/C8824809-001B-4259-8C01-3EB3B674C575",
+                "name": "CMP-051-000002-1"
+            }
+        },
+        {
+            "componentId": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/F6332583-451C-425D-8A6C-A34D2C1A236B",
+            "name": "CMP-051-000003-1",
+            "raw": {
+                "comment": "MAX3845UCQ+",
+                "description": "IC/SMT/DVI driver/MAX3845UCQ+/TQFP100",
+                "details": {
+                    "parameters": [
+                        {
+                            "name": "measuring_unit",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_energy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "filter_component_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "safety_standard",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "grid_pitch",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "capacitance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_range",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "ESR",
+                            "type": "RESISTANCE",
+                            "value": ""
+                        },
+                        {
+                            "name": "color",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "accuracy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "mounting_connection",
+                            "type": "TEXT",
+                            "value": "SMT"
+                        },
+                        {
+                            "name": "contact_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "general_function",
+                            "type": "TEXT",
+                            "value": "2:4 switch & Cable driver"
+                        },
+                        {
+                            "name": "SECOND_SOURCE",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "supply_voltage",
+                            "type": "TEXT",
+                            "value": "3.0V to +3.6V"
+                        },
+                        {
+                            "name": "angle_of_rotation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "impedance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "inductance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "orientation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "UL_file",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resistor_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "travel",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "output_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_tolerance",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "breaking_capacity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "reverse_Zener_clamp_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resolution",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "isolation_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_macrocells",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "series",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "sensitivity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "CHECK_STATE",
+                            "type": "TEXT",
+                            "value": "2015-04-27_JPI_Roc_KR"
+                        },
+                        {
+                            "name": "US_MATERIALNUMBER",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "bandwidth_limit_frequency",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "order_number",
+                            "type": "TEXT",
+                            "value": "MAX3845UCQ+"
+                        },
+                        {
+                            "name": "diode_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "threshold_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pluggable_pin_length",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "specific_feature",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "input_voltage_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "interface_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_IO_pin",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "tolerance",
+                            "type": "PERCENT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_gates",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "voltage_rating",
+                            "type": "VOLTAGE",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_saturation_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "casing",
+                            "type": "TEXT",
+                            "value": "TQFP100"
+                        },
+                        {
+                            "name": "temperature_range",
+                            "type": "TEXT",
+                            "value": "-10°C to +85°C"
+                        },
+                        {
+                            "name": "peak_reverse_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "oscillator_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_radiation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "min_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_Description",
+                            "type": "TEXT",
+                            "value": "IC/SMT/DVI driver/MAX3845UCQ+/TQFP100"
+                        },
+                        {
+                            "name": "attenuation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "socket_usage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pin_configuration",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "availability_state",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "load_capacitance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "optical_power",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_NUMBER",
+                            "type": "TEXT",
+                            "value": "1664990"
+                        },
+                        {
+                            "name": "operating_life",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "on_resistance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_DC_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ALTERNATIVE_PART",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_drivers",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "polarity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SEPS_EE_stock",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "memory_size",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "volume",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_position",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "manufacturer",
+                            "type": "TEXT",
+                            "value": "MAXIM"
+                        },
+                        {
+                            "name": "current_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_drift",
+                            "type": "TEMPERATURE",
+                            "value": ""
+                        },
+                        {
+                            "name": "power_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "luminous_intensity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "technology_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "HelpURL",
+                            "type": "TEXT",
+                            "value": "L:\\ALTIUM_LIBRARY\\COMPONENT_DOCUMENTATION\\1664990"
+                        },
+                        {
+                            "name": "chip_technology",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "off_isolation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "coil_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_principle",
+                            "type": "TEXT",
+                            "value": ""
+                        }
+                    ]
+                },
+                "folder": {
+                    "name": "Cables"
+                },
+                "id": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/F6332583-451C-425D-8A6C-A34D2C1A236B",
+                "name": "CMP-051-000003-1"
+            }
+        },
+        {
+            "componentId": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/E8E393AD-DA4F-4D15-9765-E107FBE6E193",
+            "name": "CMP-051-000004-1",
+            "raw": {
+                "comment": "011302-00",
+                "description": "FER/ASM/WIDEMOUTH",
+                "details": {
+                    "parameters": [
+                        {
+                            "name": "temperature_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "on_resistance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "casing",
+                            "type": "TEXT",
+                            "value": "BL50xHL12.2xL33.5mm"
+                        },
+                        {
+                            "name": "PART_NUMBER",
+                            "type": "TEXT",
+                            "value": "1450295"
+                        },
+                        {
+                            "name": "voltage_rating",
+                            "type": "VOLTAGE",
+                            "value": ""
+                        },
+                        {
+                            "name": "polarity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "inductance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "attenuation",
+                            "type": "TEXT",
+                            "value": "170R@100MHz"
+                        },
+                        {
+                            "name": "max_DC_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_radiation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "memory_size",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_rotation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "accuracy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "reverse_Zener_clamp_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pluggable_pin_length",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "off_isolation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "orientation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_IO_pin",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "interface_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "UL_file",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "CHECK_STATE",
+                            "type": "TEXT",
+                            "value": "2018-10-26_JPI_AB_JB"
+                        },
+                        {
+                            "name": "grid_pitch",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_saturation_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "oscillator_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "HelpURL",
+                            "type": "TEXT",
+                            "value": "L:\\ALTIUM_LIBRARY\\COMPONENT_DOCUMENTATION\\1450295"
+                        },
+                        {
+                            "name": "SEPS_EE_stock",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_principle",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "peak_reverse_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "color",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ESR",
+                            "type": "RESISTANCE",
+                            "value": ""
+                        },
+                        {
+                            "name": "power_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "socket_usage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "volume",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "SECOND_SOURCE",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resistor_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "diode_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "availability_state",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_range",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "operating_life",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "min_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "filter_component_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "US_MATERIALNUMBER",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_tolerance",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "order_number",
+                            "type": "TEXT",
+                            "value": "011302-00"
+                        },
+                        {
+                            "name": "mounting_connection",
+                            "type": "TEXT",
+                            "value": "ASSY/GLUE"
+                        },
+                        {
+                            "name": "coil_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "safety_standard",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "capacitance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "bandwidth_limit_frequency",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "output_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "threshold_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_unit",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_current",
+                            "type": "TEXT",
+                            "value": "n.a."
+                        },
+                        {
+                            "name": "max_energy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "load_capacitance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_gates",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_drift",
+                            "type": "TEMPERATURE",
+                            "value": ""
+                        },
+                        {
+                            "name": "ALTERNATIVE_PART",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_position",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "travel",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_macrocells",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "chip_technology",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "general_function",
+                            "type": "TEXT",
+                            "value": "EMI supression"
+                        },
+                        {
+                            "name": "contact_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "optical_power",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "series",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "luminous_intensity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pin_configuration",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "current_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resolution",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "tolerance",
+                            "type": "PERCENT",
+                            "value": ""
+                        },
+                        {
+                            "name": "breaking_capacity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "manufacturer",
+                            "type": "TEXT",
+                            "value": "STORZ"
+                        },
+                        {
+                            "name": "sensitivity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_drivers",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "input_voltage_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "isolation_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "technology_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "impedance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_Description",
+                            "type": "TEXT",
+                            "value": "FER/ASM/WIDEMOUTH"
+                        },
+                        {
+                            "name": "specific_feature",
+                            "type": "TEXT",
+                            "value": ""
+                        }
+                    ]
+                },
+                "folder": {
+                    "name": "Cables"
+                },
+                "id": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/E8E393AD-DA4F-4D15-9765-E107FBE6E193",
+                "name": "CMP-051-000004-1"
+            }
+        },
+        {
+            "componentId": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/EB534476-0759-4463-B0AF-356BACB6A165",
+            "name": "CMP-051-000005-1",
+            "raw": {
+                "comment": "BF4MC-6GTXRX-B1-120MM",
+                "description": "HARN/OPT/XMTR>RCVR/6.25Gbps/120mm/RED",
+                "details": {
+                    "parameters": [
+                        {
+                            "name": "inductance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_NUMBER",
+                            "type": "TEXT",
+                            "value": "1121195"
+                        },
+                        {
+                            "name": "sensitivity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "mounting_connection",
+                            "type": "TEXT",
+                            "value": "Plug-in"
+                        },
+                        {
+                            "name": "travel",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "HelpURL",
+                            "type": "TEXT",
+                            "value": "L:\\ALTIUM_LIBRARY\\COMPONENT_DOCUMENTATION\\1121195"
+                        },
+                        {
+                            "name": "max_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "socket_usage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "memory_size",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "capacitance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_DC_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "peak_reverse_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "reverse_Zener_clamp_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "grid_pitch",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "chip_technology",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "US_MATERIALNUMBER",
+                            "type": "TEXT",
+                            "value": "1121195"
+                        },
+                        {
+                            "name": "accuracy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "input_voltage_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_rotation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "safety_standard",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resolution",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "order_number",
+                            "type": "TEXT",
+                            "value": "BF4MC-6GTXRX-B1-120MM"
+                        },
+                        {
+                            "name": "filter_component_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "color",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_position",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ESR",
+                            "type": "RESISTANCE",
+                            "value": ""
+                        },
+                        {
+                            "name": "volume",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "attenuation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_macrocells",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "min_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "availability_state",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "load_capacitance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "operating_life",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "power_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "manufacturer",
+                            "type": "TEXT",
+                            "value": "Hirose"
+                        },
+                        {
+                            "name": "voltage_rating",
+                            "type": "VOLTAGE",
+                            "value": ""
+                        },
+                        {
+                            "name": "output_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "optical_power",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_saturation_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "oscillator_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "UL_file",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_principle",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_drivers",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_range",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "tolerance",
+                            "type": "PERCENT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_Description",
+                            "type": "TEXT",
+                            "value": "HARN/OPT/XMTR>RCVR/6.25Gbps/120mm/RED"
+                        },
+                        {
+                            "name": "specific_feature",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "diode_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "breaking_capacity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "isolation_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "bandwidth_limit_frequency",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "interface_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "polarity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_energy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pluggable_pin_length",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "general_function",
+                            "type": "TEXT",
+                            "value": "Electrical-Optical-Electrical"
+                        },
+                        {
+                            "name": "ALTERNATIVE_PART",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SECOND_SOURCE",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_gates",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_tolerance",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "casing",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "on_resistance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_drift",
+                            "type": "TEMPERATURE",
+                            "value": ""
+                        },
+                        {
+                            "name": "resistor_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "impedance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pin_configuration",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "CHECK_STATE",
+                            "type": "TEXT",
+                            "value": "2016-04-06_DE_XX"
+                        },
+                        {
+                            "name": "orientation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "off_isolation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "luminous_intensity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_radiation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "series",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_unit",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "threshold_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "technology_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SEPS_EE_stock",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "current_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_IO_pin",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "coil_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        }
+                    ]
+                },
+                "folder": {
+                    "name": "Cables"
+                },
+                "id": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/EB534476-0759-4463-B0AF-356BACB6A165",
+                "name": "CMP-051-000005-1"
+            }
+        },
+        {
+            "componentId": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/B71253AA-9FCA-4376-9623-22F587CA3F29",
+            "name": "CMP-051-000006-1",
+            "raw": {
+                "comment": "023866-02-BC",
+                "description": "RECEPTACLE/X-LINK/WIDE_MOUTH",
+                "details": {
+                    "parameters": [
+                        {
+                            "name": "optical_power",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "chip_technology",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_macrocells",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "grid_pitch",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SEPS_EE_stock",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pin_configuration",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_DC_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "availability_state",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "safety_standard",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "filter_component_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "diode_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "isolation_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "HelpURL",
+                            "type": "TEXT",
+                            "value": "L:\\ALTIUM_LIBRARY\\COMPONENT_DOCUMENTATION\\1457095"
+                        },
+                        {
+                            "name": "order_number",
+                            "type": "TEXT",
+                            "value": "023866-02-BC"
+                        },
+                        {
+                            "name": "measuring_unit",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "accuracy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "casing",
+                            "type": "TEXT",
+                            "value": "54.6x67x33mm"
+                        },
+                        {
+                            "name": "frequency",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "voltage_rating",
+                            "type": "VOLTAGE",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_drift",
+                            "type": "TEMPERATURE",
+                            "value": ""
+                        },
+                        {
+                            "name": "mounting_connection",
+                            "type": "TEXT",
+                            "value": "ASSY/SCREW"
+                        },
+                        {
+                            "name": "memory_size",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_saturation_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "min_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "travel",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "tolerance",
+                            "type": "PERCENT",
+                            "value": ""
+                        },
+                        {
+                            "name": "breaking_capacity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "coil_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "technology_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "on_resistance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_rotation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_radiation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "impedance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resolution",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "inductance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "luminous_intensity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "socket_usage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_drivers",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ESR",
+                            "type": "RESISTANCE",
+                            "value": ""
+                        },
+                        {
+                            "name": "pluggable_pin_length",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "current_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_energy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "capacitance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "polarity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "load_capacitance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_NUMBER",
+                            "type": "TEXT",
+                            "value": "1457095"
+                        },
+                        {
+                            "name": "volume",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "specific_feature",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "operating_life",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "manufacturer",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "sensitivity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_range",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "bandwidth_limit_frequency",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "general_function",
+                            "type": "TEXT",
+                            "value": "header holder"
+                        },
+                        {
+                            "name": "oscillator_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "reverse_Zener_clamp_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "attenuation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "threshold_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ALTERNATIVE_PART",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resistor_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "series",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_tolerance",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "CHECK_STATE",
+                            "type": "TEXT",
+                            "value": "2017-08-10_JPI_xx"
+                        },
+                        {
+                            "name": "SECOND_SOURCE",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_gates",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "output_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_principle",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "color",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "US_MATERIALNUMBER",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "power_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "peak_reverse_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_IO_pin",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "interface_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "UL_file",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "orientation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_Description",
+                            "type": "TEXT",
+                            "value": "RECEPTACLE/X-LINK/WIDE_MOUTH"
+                        },
+                        {
+                            "name": "input_voltage_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "off_isolation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_position",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_range",
+                            "type": "TEXT",
+                            "value": ""
+                        }
+                    ]
+                },
+                "folder": {
+                    "name": "Cables"
+                },
+                "id": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/B71253AA-9FCA-4376-9623-22F587CA3F29",
+                "name": "CMP-051-000006-1"
+            }
+        },
+        {
+            "componentId": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/D05F86F9-960C-48ED-AADD-7922B570C65D",
+            "name": "CMP-051-000007-1",
+            "raw": {
+                "comment": "72.76.881",
+                "description": "CABLE SUPPORT/D4.0-9.0/L 32.3mm/PA66",
+                "details": {
+                    "parameters": [
+                        {
+                            "name": "number_of_gates",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "attenuation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ALTERNATIVE_PART",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SECOND_SOURCE",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "bandwidth_limit_frequency",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_macrocells",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "on_resistance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "optical_power",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "chip_technology",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "ESR",
+                            "type": "RESISTANCE",
+                            "value": ""
+                        },
+                        {
+                            "name": "power_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "HelpURL",
+                            "type": "TEXT",
+                            "value": "L:\\ALTIUM_LIBRARY\\COMPONENT_DOCUMENTATION\\1467795"
+                        },
+                        {
+                            "name": "temperature_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "coil_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resolution",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_tolerance",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "volume",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_position",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "input_voltage_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_DC_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "luminous_intensity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_range",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "tolerance",
+                            "type": "PERCENT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_drift",
+                            "type": "TEMPERATURE",
+                            "value": ""
+                        },
+                        {
+                            "name": "travel",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "voltage_rating",
+                            "type": "VOLTAGE",
+                            "value": ""
+                        },
+                        {
+                            "name": "oscillator_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "availability_state",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_NUMBER",
+                            "type": "TEXT",
+                            "value": "1467795"
+                        },
+                        {
+                            "name": "contact_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "off_isolation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "UL_file",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "order_number",
+                            "type": "TEXT",
+                            "value": "72.76.881"
+                        },
+                        {
+                            "name": "manufacturer",
+                            "type": "TEXT",
+                            "value": "Ettinger"
+                        },
+                        {
+                            "name": "breaking_capacity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "technology_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_saturation_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "grid_pitch",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "peak_reverse_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "filter_component_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "US_MATERIALNUMBER",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_drivers",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "mounting_connection",
+                            "type": "TEXT",
+                            "value": "ASSY/CLIP (for 4.8mm Hole Ø)"
+                        },
+                        {
+                            "name": "angle_of_radiation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "impedance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "CHECK_STATE",
+                            "type": "TEXT",
+                            "value": "2020-12-02_xx_AB_xx"
+                        },
+                        {
+                            "name": "socket_usage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SEPS_EE_stock",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_Description",
+                            "type": "TEXT",
+                            "value": "CABLE SUPPORT/D4.0-9.0/L 32.3mm/PA66"
+                        },
+                        {
+                            "name": "measuring_unit",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pluggable_pin_length",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "isolation_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resistor_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "sensitivity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "casing",
+                            "type": "TEXT",
+                            "value": "4.8mm hight, cable Ø = 4-9mm"
+                        },
+                        {
+                            "name": "min_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "current_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "operating_life",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pin_configuration",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "polarity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "inductance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "capacitance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "series",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "color",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_IO_pin",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_principle",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "memory_size",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "threshold_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_rotation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "general_function",
+                            "type": "TEXT",
+                            "value": "lock clip cableholder"
+                        },
+                        {
+                            "name": "accuracy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "interface_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "reverse_Zener_clamp_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "specific_feature",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "orientation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "output_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "safety_standard",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "load_capacitance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_energy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "diode_type",
+                            "type": "TEXT",
+                            "value": ""
+                        }
+                    ]
+                },
+                "folder": {
+                    "name": "Cables"
+                },
+                "id": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/D05F86F9-960C-48ED-AADD-7922B570C65D",
+                "name": "CMP-051-000007-1"
+            }
+        },
+        {
+            "componentId": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/4BFD07CC-0F4C-4F7D-8BB2-76052B4E609E",
+            "name": "CMP-051-000008-1",
+            "raw": {
+                "comment": "0601123500",
+                "description": "CABLE-TIE L=360mm W=4.8mm",
+                "details": {
+                    "parameters": [
+                        {
+                            "name": "ESR",
+                            "type": "RESISTANCE",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "color",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "UL_file",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_macrocells",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_Description",
+                            "type": "TEXT",
+                            "value": "CABLE-TIE L=360mm W=4.8mm"
+                        },
+                        {
+                            "name": "number_of_IO_pin",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "impedance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "volume",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "safety_standard",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_range",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "isolation_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "specific_feature",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "breaking_capacity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "travel",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "mounting_connection",
+                            "type": "TEXT",
+                            "value": "ASSY/CLAMP"
+                        },
+                        {
+                            "name": "ALTERNATIVE_PART",
+                            "type": "TEXT",
+                            "value": "allowed"
+                        },
+                        {
+                            "name": "frequency",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "optical_power",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "casing",
+                            "type": "TEXT",
+                            "value": "Length=360mm, Width=4.8mm"
+                        },
+                        {
+                            "name": "supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "technology_material",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "orientation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_principle",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "peak_reverse_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pluggable_pin_length",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "polarity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "PART_NUMBER",
+                            "type": "TEXT",
+                            "value": "77500000019"
+                        },
+                        {
+                            "name": "switch_position",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_DC_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_saturation_current",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "resolution",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "output_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "pin_configuration",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "CHECK_STATE",
+                            "type": "TEXT",
+                            "value": "2014-04-29_AB_xx"
+                        },
+                        {
+                            "name": "order_number",
+                            "type": "TEXT",
+                            "value": "0601123500"
+                        },
+                        {
+                            "name": "inductance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "sensitivity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "chip_technology",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "threshold_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "power_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "HelpURL",
+                            "type": "TEXT",
+                            "value": "L:\\ALTIUM_LIBRARY\\COMPONENT_DOCUMENTATION\\77500000019"
+                        },
+                        {
+                            "name": "resistor_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "switch_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "manufacturer",
+                            "type": "TEXT",
+                            "value": "VOLLAND"
+                        },
+                        {
+                            "name": "SEPS_EE_stock",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_drivers",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "general_function",
+                            "type": "TEXT",
+                            "value": "CABLE-TIE"
+                        },
+                        {
+                            "name": "voltage_rating",
+                            "type": "VOLTAGE",
+                            "value": ""
+                        },
+                        {
+                            "name": "current_rating",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_unit",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "accuracy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "filter_component_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "min_supply_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_radiation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "off_isolation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "grid_pitch",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "series",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "SECOND_SOURCE",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "availability_state",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "number_of_gates",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "reverse_Zener_clamp_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "oscillator_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "input_voltage_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "load_capacitance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "bandwidth_limit_frequency",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_drift",
+                            "type": "TEMPERATURE",
+                            "value": ""
+                        },
+                        {
+                            "name": "tolerance",
+                            "type": "PERCENT",
+                            "value": ""
+                        },
+                        {
+                            "name": "angle_of_rotation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "attenuation",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "temperature_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "diode_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "on_resistance",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "contact_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "capacitance_value",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "frequency_tolerance",
+                            "type": "FREQUENCY",
+                            "value": ""
+                        },
+                        {
+                            "name": "memory_size",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "measuring_range",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "interface_type",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "luminous_intensity",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "US_MATERIALNUMBER",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "max_energy",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "coil_voltage",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "operating_life",
+                            "type": "TEXT",
+                            "value": ""
+                        },
+                        {
+                            "name": "socket_usage",
+                            "type": "TEXT",
+                            "value": ""
+                        }
+                    ]
+                },
+                "folder": {
+                    "name": "Cables"
+                },
+                "id": "grid:workspace:9c032b8a-d31c-404b-8fb1-ddd1ec55afd2:library:component-revision/4BFD07CC-0F4C-4F7D-8BB2-76052B4E609E",
+                "name": "CMP-051-000008-1"
+            }
+        }
+    ],
+    "snapshot": {
+        "createdAt": "2026-04-07T12:37:29.972357+00:00",
+        "fetchedCount": 736,
+        "id": 21,
+        "totalCount": 736
+    }
+}

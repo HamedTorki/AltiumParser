@@ -1,0 +1,2 @@
+# One email per line, or comma-separated on a line.
+ops@example.com

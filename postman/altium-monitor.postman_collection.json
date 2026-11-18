@@ -5,12 +5,25 @@
     "description": "Postman collection for the Flask-based Altium 365 / Nexar component monitor service.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{accessToken}}",
+        "type": "string"
+      }
+    ]
+  },
   "item": [
     {
       "name": "Health",
       "request": {
         "method": "GET",
         "header": [],
+        "auth": {
+          "type": "noauth"
+        },
         "url": {
           "raw": "{{baseUrl}}/health",
           "host": [
@@ -174,6 +187,11 @@
     {
       "key": "toIso",
       "value": "2026-03-28T00:00:00Z",
+      "type": "string"
+    },
+    {
+      "key": "accessToken",
+      "value": "",
       "type": "string"
     }
   ]

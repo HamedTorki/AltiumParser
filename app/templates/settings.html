@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% set title = "Settings | Altium Monitor" %}
+{% block body %}
+  <div class="topbar">
+    <div class="brand">
+      <div class="eyebrow">Altium 365 Monitor</div>
+      <h1 class="title">Settings</h1>
+      <p class="subtitle">Manage Nexar credentials used by the monitor and manual snapshot actions.</p>
+    </div>
+    <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+      <a class="button secondary" href="{{ url_for('ui_dashboard') }}">Back To Dashboard</a>
+      {% if user %}
+        <span class="badge">Signed in as {{ user }}</span>
+      {% endif %}
+      {% if login_enabled %}
+        <a class="button secondary" href="{{ url_for('logout') }}">Logout</a>
+      {% endif %}
+    </div>
+  </div>
+
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      <div class="grid" style="margin-bottom: 20px;">
+        {% for category, message in messages %}
+          <div class="{{ 'error' if category == 'error' else 'panel' }}" style="{{ 'padding: 14px 16px;' if category != 'error' else '' }}">
+            {% if category != 'error' %}
+              <div class="eyebrow">Settings</div>
+              <div>{{ message }}</div>
+            {% else %}
+              {{ message }}
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  <div class="panel" style="padding: 20px; margin-bottom: 20px;">
+    <div class="eyebrow">Current Values</div>
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-top: 14px;">
+      <div>
+        <label>NEXAR_ACCESS_TOKEN</label>
+        <input type="text" value="{{ masked_values.NEXAR_ACCESS_TOKEN or 'Not set' }}" readonly>
+      </div>
+      <div>
+        <label>NEXAR_CLIENT_ID</label>
+        <input type="text" value="{{ masked_values.NEXAR_CLIENT_ID or 'Not set' }}" readonly>
+      </div>
+      <div>
+        <label>NEXAR_CLIENT_SECRET</label>
+        <input type="text" value="{{ masked_values.NEXAR_CLIENT_SECRET or 'Not set' }}" readonly>
+      </div>
+      <div>
+        <label>ALTIUM_WORKSPACE_URL</label>
+        <input type="text" value="{{ masked_values.ALTIUM_WORKSPACE_URL or 'Not set' }}" readonly>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" style="padding: 20px;">
+    <div class="eyebrow">Update Nexar Credentials</div>
+    <p class="subtitle" style="margin-top: 6px;">Only filled fields will be saved. Values are written to the configured `.env` file and applied to the running app.</p>
+    <form method="post" action="{{ url_for('ui_save_settings') }}" class="grid" style="margin-top: 16px;">
+      <div>
+        <label for="NEXAR_ACCESS_TOKEN">NEXAR_ACCESS_TOKEN</label>
+        <input id="NEXAR_ACCESS_TOKEN" name="NEXAR_ACCESS_TOKEN" type="password" autocomplete="off" placeholder="Paste a new access token">
+      </div>
+      <div>
+        <label for="NEXAR_CLIENT_ID">NEXAR_CLIENT_ID</label>
+        <input id="NEXAR_CLIENT_ID" name="NEXAR_CLIENT_ID" type="text" autocomplete="off" placeholder="Paste a new client ID">
+      </div>
+      <div>
+        <label for="NEXAR_CLIENT_SECRET">NEXAR_CLIENT_SECRET</label>
+        <input id="NEXAR_CLIENT_SECRET" name="NEXAR_CLIENT_SECRET" type="password" autocomplete="off" placeholder="Paste a new client secret">
+      </div>
+      <div>
+        <label for="ALTIUM_WORKSPACE_URL">ALTIUM_WORKSPACE_URL</label>
+        <input id="ALTIUM_WORKSPACE_URL" name="ALTIUM_WORKSPACE_URL" type="text" autocomplete="off" placeholder="https://your-workspace.365.altium.com/">
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button type="submit">Save Settings</button>
+        <a class="button secondary" href="{{ url_for('ui_dashboard') }}">Cancel</a>
+      </div>
+    </form>
+  </div>
+{% endblock %}

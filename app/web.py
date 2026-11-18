@@ -6,6 +6,7 @@ from .service import (
     build_diff_from_days_ago_range,
     build_diff_from_minutes_ago,
     build_diff_from_time_range,
+    build_latest_raw_response,
     build_latest_diff,
 )
 from .storage import get_latest_snapshot, init_database
@@ -73,6 +74,25 @@ def register_routes(app):
                 "fetchedCount": latest["fetched_count"],
             }
         )
+
+    @app.get("/snapshots/latest/raw")
+    def latest_snapshot_raw():
+        raw_limit = request.args.get("limit", "10")
+        try:
+            limit = _parse_non_negative_int(raw_limit, "limit")
+        except ValueError as exc:
+            return jsonify({"error": str(exc)}), 400
+
+        if limit == 0:
+            limit = 10
+
+        try:
+            payload = build_latest_raw_response(app.config["DATABASE_PATH"], limit=limit)
+        except ValueError as exc:
+            return jsonify({"error": str(exc)}), 404
+        except Exception as exc:
+            return jsonify({"error": str(exc)}), 500
+        return jsonify(payload)
 
     @app.get("/diff")
     def diff():

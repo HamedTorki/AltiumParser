@@ -123,6 +123,43 @@ def save_snapshot(db_path, result):
     return snapshot_id, created_at
 
 
+def prune_snapshots_older_than(db_path, cutoff_iso):
+    connection = get_connection(db_path)
+    rows = connection.execute(
+        """
+        SELECT id
+        FROM snapshots
+        WHERE created_at < ?
+        ORDER BY created_at ASC
+        """,
+        (cutoff_iso,),
+    ).fetchall()
+
+    snapshot_ids = [row["id"] for row in rows]
+    if not snapshot_ids:
+        connection.close()
+        return 0
+
+    placeholders = ",".join("?" for _ in snapshot_ids)
+    connection.execute(
+        f"""
+        DELETE FROM components
+        WHERE snapshot_id IN ({placeholders})
+        """,
+        snapshot_ids,
+    )
+    connection.execute(
+        f"""
+        DELETE FROM snapshots
+        WHERE id IN ({placeholders})
+        """,
+        snapshot_ids,
+    )
+    connection.commit()
+    connection.close()
+    return len(snapshot_ids)
+
+
 def get_latest_snapshot(db_path):
     connection = get_connection(db_path)
     row = connection.execute(
@@ -145,6 +182,22 @@ def get_snapshot_at_or_before(db_path, target_iso):
         FROM snapshots
         WHERE created_at <= ?
         ORDER BY created_at DESC
+        LIMIT 1
+        """,
+        (target_iso,),
+    ).fetchone()
+    connection.close()
+    return row
+
+
+def get_snapshot_at_or_after(db_path, target_iso):
+    connection = get_connection(db_path)
+    row = connection.execute(
+        """
+        SELECT id, workspace_url, created_at, total_count, fetched_count
+        FROM snapshots
+        WHERE created_at >= ?
+        ORDER BY created_at ASC
         LIMIT 1
         """,
         (target_iso,),
@@ -185,3 +238,29 @@ def load_snapshot_components(db_path, snapshot_id):
     for row in rows:
         components[row["component_id"]] = json.loads(row["raw_json"])
     return components
+
+
+def load_snapshot_raw_rows(db_path, snapshot_id, limit=10):
+    connection = get_connection(db_path)
+    rows = connection.execute(
+        """
+        SELECT component_id, name, raw_json
+        FROM components
+        WHERE snapshot_id = ?
+        ORDER BY name ASC, component_id ASC
+        LIMIT ?
+        """,
+        (snapshot_id, limit),
+    ).fetchall()
+    connection.close()
+
+    raw_rows = []
+    for row in rows:
+        raw_rows.append(
+            {
+                "componentId": row["component_id"],
+                "name": row["name"],
+                "raw": json.loads(row["raw_json"]),
+            }
+        )
+    return raw_rows

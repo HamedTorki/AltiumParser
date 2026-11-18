@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% set title = "Login | Altium Monitor" %}
+{% block body %}
+  <div class="topbar">
+    <div class="brand">
+      <div class="eyebrow">Altium 365 Monitor</div>
+      <h1 class="title">Sign In</h1>
+      <p class="subtitle">Use the local dashboard account to view snapshot diffs and revision changes.</p>
+    </div>
+  </div>
+
+  <div class="panel" style="max-width: 480px; padding: 28px; margin-top: 24px;">
+    {% if error %}
+      <div class="error" style="margin-bottom: 16px;">{{ error }}</div>
+    {% endif %}
+    <form method="post" class="grid">
+      <div>
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" autocomplete="username" required>
+      </div>
+      <div>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+{% endblock %}

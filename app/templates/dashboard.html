@@ -1,0 +1,203 @@
+{% extends "base.html" %}
+{% set title = "Dashboard | Altium Monitor" %}
+{% block body %}
+  <div class="topbar">
+    <div class="brand">
+      <div class="eyebrow">Altium 365 Monitor</div>
+      <h1 class="title">Change Dashboard</h1>
+      <p class="subtitle">Browse snapshot history, revision bumps, and parameter-level changes from the same Flask service.</p>
+    </div>
+    <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+      <a class="button secondary" href="{{ url_for('ui_settings') }}">Settings</a>
+      {% if user %}
+        <span class="badge">Signed in as {{ user }}</span>
+      {% endif %}
+      {% if login_enabled %}
+        <a class="button secondary" href="{{ url_for('logout') }}">Logout</a>
+      {% endif %}
+    </div>
+  </div>
+
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      <div class="grid" style="margin-bottom: 20px;">
+        {% for category, message in messages %}
+          <div class="{{ 'error' if category == 'error' else 'panel' }}" style="{{ 'padding: 14px 16px;' if category != 'error' else '' }}">
+            {% if category != 'error' %}
+              <div class="eyebrow">Snapshot</div>
+              <div>{{ message }}</div>
+            {% else %}
+              {{ message }}
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  <div class="panel" style="padding: 20px; margin-bottom: 20px; border: 2px solid var(--accent);">
+    <div class="topbar" style="margin-bottom: 12px;">
+      <div>
+        <div class="eyebrow">Manual Snapshot</div>
+        <p class="subtitle">Run a fresh Nexar fetch immediately instead of waiting for the next scheduled 2-hour poll.</p>
+      </div>
+      <form method="post" action="{{ url_for('ui_take_snapshot') }}">
+        <button type="submit">Take Snapshot Now</button>
+      </form>
+    </div>
+    <p class="muted" style="margin: 0;">The manual run uses the same save, diff, and retention logic as the background monitor.</p>
+  </div>
+
+  <div class="panel" style="padding: 20px; margin-bottom: 20px;">
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+      <form method="get" action="{{ url_for('ui_dashboard') }}" class="grid" style="gap:10px;">
+        <input type="hidden" name="mode" value="latest">
+        <label>Latest Diff</label>
+        <p class="muted" style="margin:0;">Compare the latest snapshot with the previous one.</p>
+        <button type="submit">Show Latest</button>
+      </form>
+
+      <form method="get" action="{{ url_for('ui_dashboard') }}" class="grid" style="gap:10px;">
+        <input type="hidden" name="mode" value="minutes">
+        <label for="minutes">Minutes Ago</label>
+        <input id="minutes" name="minutes" type="number" min="0" value="{{ request.args.get('minutes', '10') }}">
+        <button type="submit">Compare Window</button>
+      </form>
+
+      <form method="get" action="{{ url_for('ui_dashboard') }}" class="grid" style="gap:10px;">
+        <input type="hidden" name="mode" value="days">
+        <label for="fromDaysAgo">Days Ago</label>
+        <div class="grid" style="grid-template-columns: 1fr 1fr;">
+          <input id="fromDaysAgo" name="fromDaysAgo" type="number" min="0" value="{{ request.args.get('fromDaysAgo', '5') }}" placeholder="From">
+          <input id="toDaysAgo" name="toDaysAgo" type="number" min="0" value="{{ request.args.get('toDaysAgo', '2') }}" placeholder="To">
+        </div>
+        <button type="submit">Compare Days</button>
+      </form>
+
+      <form method="get" action="{{ url_for('ui_dashboard') }}" class="grid" style="gap:10px;">
+        <input type="hidden" name="mode" value="range">
+        <label for="from">Absolute Range</label>
+        <input id="from" name="from" type="text" value="{{ request.args.get('from', '') }}" placeholder="2026-03-30T12:50:00+00:00">
+        <input id="to" name="to" type="text" value="{{ request.args.get('to', '') }}" placeholder="2026-03-30T14:25:00+00:00">
+        <button type="submit">Compare Dates</button>
+      </form>
+    </div>
+  </div>
+
+  {% if error %}
+    <div class="error" style="margin-bottom: 20px;">{{ error }}</div>
+  {% endif %}
+
+  {% if payload %}
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); margin-bottom: 20px;">
+      <div class="panel" style="padding: 18px;">
+        <div class="eyebrow">Added</div>
+        <div style="font-size: 34px; font-weight: 800;">{{ payload.summary.added }}</div>
+      </div>
+      <div class="panel" style="padding: 18px;">
+        <div class="eyebrow">Removed</div>
+        <div style="font-size: 34px; font-weight: 800;">{{ payload.summary.removed }}</div>
+      </div>
+      <div class="panel" style="padding: 18px;">
+        <div class="eyebrow">Updated</div>
+        <div style="font-size: 34px; font-weight: 800;">{{ payload.summary.updated }}</div>
+      </div>
+      <div class="panel" style="padding: 18px;">
+        <div class="eyebrow">Revision Changed</div>
+        <div style="font-size: 34px; font-weight: 800;">{{ payload.summary.revisionChanged }}</div>
+      </div>
+    </div>
+
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-bottom: 20px;">
+      <div class="panel" style="padding: 18px;">
+        <div class="eyebrow">From Snapshot</div>
+        <div style="font-weight: 700; margin-top: 8px;">{{ payload.fromSnapshot.createdAt }}</div>
+        <div class="muted">ID {{ payload.fromSnapshot.id }} | {{ payload.fromSnapshot.fetchedCount }} components</div>
+      </div>
+      <div class="panel" style="padding: 18px;">
+        <div class="eyebrow">To Snapshot</div>
+        <div style="font-weight: 700; margin-top: 8px;">{{ payload.toSnapshot.createdAt }}</div>
+        <div class="muted">ID {{ payload.toSnapshot.id }} | {{ payload.toSnapshot.fetchedCount }} components</div>
+      </div>
+    </div>
+
+    {% if payload.resolvedRange %}
+      <div class="panel" style="padding: 18px; margin-bottom: 20px;">
+        <div class="eyebrow">Resolved Range</div>
+        <p class="muted">Requested times are mapped to the closest usable snapshots.</p>
+        <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+          <div>
+            <strong>From:</strong> {{ payload.resolvedRange.from.match }}<br>
+            <span class="muted">{{ payload.resolvedRange.from.snapshot.createdAt }}</span>
+          </div>
+          <div>
+            <strong>To:</strong> {{ payload.resolvedRange.to.match }}<br>
+            <span class="muted">{{ payload.resolvedRange.to.snapshot.createdAt }}</span>
+          </div>
+        </div>
+      </div>
+    {% endif %}
+
+    {% for section_name, items in [("Revision Changed", payload.revisionChanged), ("Updated", payload.updated)] %}
+      <div class="panel" style="padding: 20px; margin-bottom: 20px;">
+        <div class="topbar" style="margin-bottom: 14px;">
+          <div>
+            <div class="eyebrow">{{ section_name }}</div>
+            <p class="subtitle">{{ items|length }} change(s)</p>
+          </div>
+        </div>
+        {% if items %}
+          <div class="grid">
+            {% for item in items %}
+              <div style="padding: 16px; border: 1px solid var(--line); border-radius: 18px; background: #fff;">
+                <div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+                  <strong>{{ item.before.name if item.before else "-" }} -> {{ item.after.name if item.after else "-" }}</strong>
+                  {% if item.family %}
+                    <span class="badge">{{ item.family }}</span>
+                  {% endif %}
+                </div>
+                {% if item.field_changes %}
+                  <div style="margin-top: 12px;">
+                    <div class="eyebrow">Field Changes</div>
+                    {% for change in item.field_changes %}
+                      <div class="muted">{{ change.field }}: {{ change.before }} → {{ change.after }}</div>
+                    {% endfor %}
+                  </div>
+                {% endif %}
+                {% if item.parameter_changes %}
+                  <div style="margin-top: 12px;">
+                    <div class="eyebrow">Parameter Changes</div>
+                    {% for change in item.parameter_changes %}
+                      <div class="muted">{{ change.name }} ({{ change.kind }}): {{ change.before.value if change.before else "None" }} → {{ change.after.value if change.after else "None" }}</div>
+                    {% endfor %}
+                  </div>
+                {% endif %}
+              </div>
+            {% endfor %}
+          </div>
+        {% else %}
+          <p class="muted">No {{ section_name.lower() }} in this comparison.</p>
+        {% endif %}
+      </div>
+    {% endfor %}
+
+    {% for section_name, items in [("Added", payload.added), ("Removed", payload.removed)] %}
+      <div class="panel" style="padding: 20px; margin-bottom: 20px;">
+        <div class="eyebrow">{{ section_name }}</div>
+        {% if items %}
+          <div class="grid" style="margin-top: 14px;">
+            {% for item in items %}
+              <div style="padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: #fff;">
+                <strong>{{ item.name }}</strong>
+                <div class="muted">{{ item.id }}</div>
+                <div class="muted">Folder: {{ item.folder.name if item.folder else "-" }}</div>
+              </div>
+            {% endfor %}
+          </div>
+        {% else %}
+          <p class="muted">No {{ section_name.lower() }} components in this comparison.</p>
+        {% endif %}
+      </div>
+    {% endfor %}
+  {% endif %}
+{% endblock %}
