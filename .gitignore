@@ -3,3 +3,8 @@
 *.db-journal
 *.db-wal
 *.db-shm
+
+# Local credentials and credential-bearing utility scripts
+.env
+tests/main.py
+tests/test.py
